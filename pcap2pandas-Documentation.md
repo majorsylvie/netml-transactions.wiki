@@ -1,0 +1,2 @@
+- How it's doing the parsing
+- Is it straightforward
